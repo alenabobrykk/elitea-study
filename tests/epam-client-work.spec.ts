@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test.describe('EPAM - Client Work navigation', () => {
+test.describe('EPAM - Client Work flow', () => {
   test('Navigate to EPAM, open Services, click Explore Our Client Work and verify Client Work text', async ({ page }) => {
     // Navigate to EPAM homepage
     await page.goto('https://www.epam.com', { waitUntil: 'domcontentloaded' });
